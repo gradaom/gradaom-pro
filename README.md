@@ -173,7 +173,11 @@ open_to:     Contract • Fractional CTO • Senior IC roles
 
 ## 📊 GitHub Stats
 
-<div align="center"> [![GitHub Streak](https://gitstrength.netlify.app/api/card-with-avatar?username=gradaom&theme=%7B%22backgroundColor%22%3A%22%2314532d%22%2C%22textColor%22%3A%22%23dcfce7%22%2C%22accentColor%22%3A%22%2322c55e%22%2C%22borderColor%22%3A%22%23166534%22%2C%22waterColor%22%3A%22%2322c55e%22%2C%22streakColor%22%3A%22%23ecf4ef%22%7D)](https://github.com/web2and3/gitstrength-github-improver) </div>
+<div align="center">
+
+[![GitHub Streak](https://gitstrength.netlify.app/api/card-with-avatar?username=gradaom&theme=%7B%22backgroundColor%22%3A%22%231a1b27%22%2C%22textColor%22%3A%22%23ffffff%22%2C%22accentColor%22%3A%22%2300d4aa%22%2C%22borderColor%22%3A%22%2330363d%22%2C%22waterColor%22%3A%22%2300d4aa%22%2C%22streakColor%22%3A%22%23ff6b6b%22%7D)](https://github.com/web2and3/gitstrength-github-improver)
+
+</div>
 
 ---
 
