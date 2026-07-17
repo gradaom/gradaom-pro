@@ -173,19 +173,7 @@ open_to:     Contract • Fractional CTO • Senior IC roles
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=gradaom&hide_border=true&background=0D1117&stroke=6366F1&ring=6366F1&fire=F59E0B&currStreakLabel=6366F1&sideLabels=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideNums=C9D1D9" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gradaom&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" />
-</p>
-
-<details>
-  <summary><b>📈 Contribution Graph</b></summary>
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gradaom&bg_color=0D1117&color=6366F1&line=6366F1&point=F59E0B&area=true&hide_border=true" />
-</details>
+<div align="center"> [![GitHub Streak](https://gitstrength.netlify.app/api/card-with-avatar?username=gradaom&theme=%7B%22backgroundColor%22%3A%22%2314532d%22%2C%22textColor%22%3A%22%23dcfce7%22%2C%22accentColor%22%3A%22%2322c55e%22%2C%22borderColor%22%3A%22%23166534%22%2C%22waterColor%22%3A%22%2322c55e%22%2C%22streakColor%22%3A%22%23ecf4ef%22%7D)](https://github.com/web2and3/gitstrength-github-improver) </div>
 
 ---
 
